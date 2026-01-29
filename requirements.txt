@@ -1,0 +1,9 @@
+customtkinter
+pillow
+psycopg2-binary
+num2words
+fpdf2
+reportlab
+openpyxl
+tkcalendar
+pandas
